@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>منصة روابط Max_r444</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 70% 40%, #4ea8de 0%, #1d3557 100%);
+      font-family: 'Tajawal', Arial, sans-serif;
+      color: #fff;
+    }
+    .container {
+      max-width: 800px;
+      margin: 60px auto 0;
+      padding: 24px;
+      border-radius: 28px;
+      background: rgba(25, 45, 70, 0.87);
+      box-shadow: 0 22px 40px 0 #0004;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      color: #f18973;
+      letter-spacing: 2px;
+      font-weight: 800;
+      text-shadow: 0 2px 12px #0006;
+    }
+    .social-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      margin: 48px auto 0;
+    }
+    .social-card {
+      background: linear-gradient(125deg,#f8ffae66 0%,#43cea278 47%,#ff6a00a8 100%);
+      border-radius: 22px;
+      width: 150px;
+      height: 160px;
+      box-shadow: 0 7px 22px #0002;
+      text-decoration: none;
+      color: #1d3557;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: transform .22s, box-shadow .22s, background .22s;
+      position: relative;
+      overflow: hidden;
+      font-weight: bold;
+    }
+    .social-card:hover {
+      transform: scale(1.09) translateY(-10px) rotate(-3deg);
+      background: linear-gradient(-125deg,#fed6ff 0%,#9ef1ff 100%);
+      box-shadow: 0 16px 32px #0003;
+      color: #e63946;
+    }
+    .social-card img {
+      width: 56px;
+      height: 56px;
+      margin-bottom: 12px;
+      margin-top: 7px;
+      transition: transform .25s;
+    }
+    .social-card:hover img { transform: scale(1.26) rotate(-6deg);}
+    .social-card .username {
+      margin-top: 7px;
+      font-size: 1.05em;
+      color: #457b9d;
+      direction: ltr;
+      font-family: 'Courier', monospace;
+      text-shadow: 0 1px 6px #fff6;
+      word-break: break-all;
+    }
+    .social-card .label-app { font-size: 1.15em; font-family:'Tajawal',sans-serif;}
+    @media (max-width:650px){
+      .social-list { gap: 18px;}
+      .social-card{ width: 120px; height: 120px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>روابط MAX_R444 الرسمية</h1>
+    <div class="social-list">
+      <a class="social-card" href="https://open.spotify.com/user/31c4gt2nmfchgrue6je4h6vvb3xa?si=4f93ba1c103c4e6a" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111624.png" alt="Spotify">
+        <span class="label-app">Spotify</span>
+      </a>
+      <a class="social-card" href="https://www.roblox.com/users/3024881045/profile" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111342.png" alt="Roblox">
+        <span class="label-app">Roblox</span>
+      </a>
+      <a class="social-card" href="https://www.tiktok.com/@m_oj.t" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/3046/3046122.png" alt="TikTok">
+        <span class="label-app">TikTok</span>
+      </a>
+      <a class="social-card" href="#" onclick="copyDiscordUsername(); return false;">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111370.png" alt="Discord">
+        <span class="label-app">Discord</span>
+        <span class="username" id="discordUser">z.w2</span>
+      </a>
+      <a class="social-card" href="https://www.youtube.com/@Max_r444" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube">
+        <span class="label-app">YouTube</span>
+      </a>
+      <a class="social-card" href="https://www.instagram.com/m.oj_t/" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+        <span class="label-app">Instagram</span>
+      </a>
+    </div>
+    <p style="color:#99e2b4; font-size:1.13em; margin-top:50px;">
+      لاستخدام يوزر ديسكورد فقط انسخ: <span style="background:#fff2;color:#1d3557;font-weight:bold;padding:4px 14px;border-radius:10px;">z.w2</span>
+    </p>
+  </div>
+  <script>
+    function copyDiscordUsername() {
+      var user = document.getElementById('discordUser').textContent;
+      navigator.clipboard.writeText(user);
+      alert('تم نسخ يوزرك على ديسكورد: ' + user);
+    }
+  </script>
+</body>
+</html>
